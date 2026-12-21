@@ -5,7 +5,7 @@
  "youtube": 47,
  "tiktok": 603,
  "tiktok_fecha": "2026-12-15",
- "live": true,
+ "live": false,
  "historial": [
   {
    "f": "2026-12-11",
@@ -68,5 +68,5 @@
    "tk": 603
   }
  ],
- "actualizado": "2026-12-21T18:05:21+00:00"
+ "actualizado": "2026-12-21T20:05:21+00:00"
 }
